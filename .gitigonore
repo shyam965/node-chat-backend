@@ -1,0 +1,24 @@
+# Ignore everything
+*
+
+# Allow .gitignore itself (important!)
+!.gitignore
+
+# Allow all files inside the uploads folder
+!uploads/
+!uploads/**
+uploads/
+
+# Ignore temporary or backup files
+*.tmp
+*.log
+*.bak
+
+# Ignore system-specific files
+.DS_Store
+Thumbs.db
+
+# Ignore dependency directories
+node_modules/
+venv/
+__pycache__/
